@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: #4285F4;
+  --primary-dark: #3367D6;
+  --secondary: #1e293b;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Outfit', var(--font-outfit, Arial, sans-serif);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.02em;
+  font-weight: 600; /* SemiBold */
+  font-family: 'Outfit', var(--font-outfit, Arial, sans-serif);
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition-colors;
+  }
+  
+  .btn-outline {
+    @apply px-4 py-2 text-blue-600 border border-blue-600 rounded-full hover:bg-blue-50 transition-colors;
+  }
+
+  .hero-heading {
+    @apply text-5xl md:text-6xl lg:text-[96px] font-semibold leading-[0.93] tracking-[-0.02em];
+    font-family: 'Outfit', var(--font-outfit, Arial, sans-serif);
+  }
+  
+  .networking-heading {
+    @apply text-3xl md:text-4xl lg:text-5xl font-semibold tracking-[-0.02em] leading-tight;
+    font-family: 'Outfit', var(--font-outfit, Arial, sans-serif);
+  }
+}
